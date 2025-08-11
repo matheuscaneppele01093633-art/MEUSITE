@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LePão - Vaga Confeiteiro</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to bottom, #fff8e1, #ffffff, #fff3cd);
+        color: #333;
+    }
+    header {
+        max-width: 1200px;
+        margin: auto;
+        padding: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    header .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    header .logo-icon {
+        background: #d97706;
+        color: white;
+        font-weight: bold;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    nav a {
+        margin-left: 20px;
+        text-decoration: none;
+        color: #333;
+        font-weight: bold;
+    }
+    nav a:hover {
+        text-decoration: underline;
+    }
+    .btn {
+        background: #d97706;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: bold;
+        display: inline-block;
+    }
+    .btn:hover {
+        opacity: 0.9;
+    }
+    section {
+        max-width: 1200px;
+        margin: auto;
+        padding: 40px 20px;
+    }
+    .card {
+        background: white;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        margin-bottom: 20px;
+    }
+    h2, h3, h4 {
+        margin-top: 0;
+    }
+    ul, ol {
+        margin-top: 10px;
+        padding-left: 20px;
+    }
+    input, textarea, button {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+    }
+    button {
+        background: #d97706;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+    }
+    button:hover {
+        opacity: 0.9;
+    }
+    footer {
+        text-align: center;
+        padding: 20px;
+        font-size: 14px;
+        color: #666;
+    }
+    .foto-padaria {
+        width: 100%;
+        max-height: 400px;
+        object-fit: cover;
+        border-radius: 12px;
+        margin: 20px 0;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+</style>
+<script>
+    function enviarEmail() {
+        let nome = document.getElementById('nome').value;
+        let email = document.getElementById('email').value;
+        let telefone = document.getElementById('telefone').value;
+        let mensagem = document.getElementById('mensagem').value;
+
+        let assunto = encodeURIComponent("Candidatura: Confeiteiro - " + nome);
+        let corpo = encodeURIComponent(
+            "Nome: " + nome + "\nEmail: " + email + "\nTelefone: " + telefone + "\n\nMensagem:\n" + mensagem
+        );
+
+        window.location.href = "mailto:LePãoRH019@gmail.com?subject=" + assunto + "&body=" + corpo;
+    }
+</script>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <div class="logo-icon">LP</div>
+        <div>
+            <h1>LePão</h1>
+            <p>Padaria & Confeitaria artesanal</p>
+        </div>
+    </div>
+    <nav>
+        <a href="#vaga">Vaga</a>
+        <a href="#requisitos">Requisitos</a>
+        <a href="#atividades">Atividades</a>
+        <a href="#contato" class="btn">Candidatar-se</a>
+    </nav>
+</header>
+
+<section>
+    <img src="https://images.unsplash.com/photo-1608198093002-0ec2d87a5d46?auto=format&fit=crop&w=1200&q=80" alt="Padaria LePão" class="foto-padaria">
+
+    <h2>Confeiteiro</h2>
+    <p>Junte-se ao time da <b>LePão</b> para criar pães, bolos e doces que encantam a cidade.</p>
+
+    <div class="card">
+        <h3>Informações da Padaria</h3>
+        <ul>
+            <li><b>Local:</b> R. Presidente Castelo Branco - 402 - Dois Vizinhos - PR</li>
+            <li><b>Horário de atendimento:</b><br>
+                SEG à SEX: 7:00 às 20:00<br>
+                SÁB e DOM: 7:00 às 12:00
+            </li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Resumo da vaga</h3>
+        <ul>
+            <li><b>Função:</b> Confeiteiro</li>
+            <li><b>Salário:</b> R$ 2.014,55 — R$ 3.215,30</li>
+            <li><b>Benefícios:</b> Refeição no local</li>
+            <li><b>Contato:</b> LePãoRH019@gmail.com • (46) 9938-4900</li>
+        </ul>
+    </div>
+
+    <div id="atividades" class="card">
+        <h3>Principais atividades</h3>
+        <ol>
+            <li>Preparar massas e recheios seguindo padrões da padaria.</li>
+            <li>Produzir bolos, tortas, doces e salgados.</li>
+            <li>Controlar tempo e temperatura de assados.</li>
+            <li>Garantir padrão de qualidade dos produtos.</li>
+        </ol>
+    </div>
+
+    <div id="requisitos" class="card">
+        <h3>Requisitos</h3>
+        <ul>
+            <li>Ensino médio completo; curso técnico é diferencial.</li>
+            <li>1-2 anos de experiência em confeitaria.</li>
+            <li>Conhecimento em boas práticas de higiene.</li>
+        </ul>
+        <ul>
+            <li>Experiência na preparação de massas, montagem e forno;</li>
+            <li>Agilidade e compromisso com a qualidade;</li>
+            <li>Disponibilidade para horários flexíveis.</li>
+        </ul>
+    </div>
+
+    <div id="contato" class="card">
+        <h3>Candidatura & Contato</h3>
+        <form onsubmit="enviarEmail(); return false;">
+            <label>Nome completo</label>
+            <input type="text" id="nome" required>
+
+            <label>Email</label>
+            <input type="email" id="email" required>
+
+            <label>Telefone</label>
+            <input type="tel" id="telefone" required>
+
+            <label>Mensagem</label>
+            <textarea id="mensagem"></textarea>
+
+            <label>Anexar currículo (apenas registro visual)</label>
+            <input type="file" accept=".pdf,.doc,.docx">
+
+            <button type="submit">Enviar candidatura</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    LePão — Padaria & Confeitaria • R. Presidente Castelo Branco - 402 - Dois Vizinhos - PR • © 2025
+</footer>
+
+</body>
+</html>
